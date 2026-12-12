@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="JDSRefrigerator"]/comps/li[@Class="RimFridge.CompProperties_Refrigerator" or @Class="LWM.DeepStorage.Properties"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSRefrigerator"]/building</xpath>
+    <value>
+      <maxItemsInCell>8</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSRefrigerator"]</xpath>
+    <value>
+      <thingClass>AdaptiveStorage.ThingClass</thingClass>
+      <modExtensions>
+        <li Class="AdaptiveStorage.Extension">
+          <temperature>
+            <coolingOffset>100</coolingOffset>
+            <coolingMin>-10</coolingMin>
+          </temperature>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="JDSMegaFridge"]/comps/li[@Class="RimFridge.CompProperties_Refrigerator" or @Class="LWM.DeepStorage.Properties"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSMegaFridge"]/building</xpath>
+    <value>
+      <maxItemsInCell>8</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSMegaFridge"]</xpath>
+    <value>
+      <thingClass>AdaptiveStorage.ThingClass</thingClass>
+      <modExtensions>
+        <li Class="AdaptiveStorage.Extension">
+          <temperature>
+            <coolingOffset>100</coolingOffset>
+            <coolingMin>-10</coolingMin>
+          </temperature>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="JDS_Med_Storage"]/comps/li[@Class="RimFridge.CompProperties_Refrigerator" or @Class="LWM.DeepStorage.Properties"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDS_Med_Storage"]/building</xpath>
+    <value>
+      <maxItemsInCell>12</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDS_Med_Storage"]</xpath>
+    <value>
+      <thingClass>AdaptiveStorage.ThingClass</thingClass>
+      <modExtensions>
+        <li Class="AdaptiveStorage.Extension">
+          <temperature>
+            <coolingOffset>100</coolingOffset>
+            <coolingMin>-10</coolingMin>
+          </temperature>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="JDSVending_Machine"]/comps/li[@Class="RimFridge.CompProperties_Refrigerator" or @Class="LWM.DeepStorage.Properties"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSVending_Machine"]/building</xpath>
+    <value>
+      <maxItemsInCell>12</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSVending_Machine"]</xpath>
+    <value>
+      <thingClass>AdaptiveStorage.ThingClass</thingClass>
+      <modExtensions>
+        <li Class="AdaptiveStorage.Extension">
+          <temperature>
+            <coolingOffset>100</coolingOffset>
+            <coolingMin>-10</coolingMin>
+          </temperature>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="JDSVending_Machine_two"]/comps/li[@Class="RimFridge.CompProperties_Refrigerator" or @Class="LWM.DeepStorage.Properties"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSVending_Machine_two"]/building</xpath>
+    <value>
+      <maxItemsInCell>12</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="JDSVending_Machine_two"]</xpath>
+    <value>
+      <thingClass>AdaptiveStorage.ThingClass</thingClass>
+      <modExtensions>
+        <li Class="AdaptiveStorage.Extension">
+          <temperature>
+            <coolingOffset>100</coolingOffset>
+            <coolingMin>-10</coolingMin>
+          </temperature>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+</Patch>
