@@ -1,0 +1,7 @@
+<ModMetaData>
+  <name>Mega Fridge HSK 1.7 test patch</name>
+  <author>Local QA</author>
+  <packageId>local.qa.megafridgepatch</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <loadAfter><li>jangodsoul.simplestorage</li><li>sbz.neatstoragefridge</li></loadAfter>
+</ModMetaData>

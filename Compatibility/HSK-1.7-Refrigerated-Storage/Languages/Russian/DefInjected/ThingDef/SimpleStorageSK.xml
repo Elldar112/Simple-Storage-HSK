@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <JDS_Wooden_Crate.label>деревянный ящик A</JDS_Wooden_Crate.label>
+  <JDS_Wooden_Crate.description>Открытый ящик из деревянных реек для хранения и перевозки грузов.</JDS_Wooden_Crate.description>
+  <JDS_Wooden_Crate_Two.label>деревянный ящик A2</JDS_Wooden_Crate_Two.label>
+  <JDS_Wooden_Crate_Two.description>Открытый ящик из деревянных реек для хранения и перевозки грузов.</JDS_Wooden_Crate_Two.description>
+  <JDS_Wooden_Crate_Three.label>деревянный ящик A3</JDS_Wooden_Crate_Three.label>
+  <JDS_Wooden_Crate_Three.description>Открытый ящик из деревянных реек для хранения и перевозки грузов.</JDS_Wooden_Crate_Three.description>
+  <JDS_Wooden_Crate_four.label>деревянный ящик A4</JDS_Wooden_Crate_four.label>
+  <JDS_Wooden_Crate_four.description>Открытый ящик из деревянных реек для хранения и перевозки грузов.</JDS_Wooden_Crate_four.description>
+  <JDS_Wooden_Crate_B.label>деревянный ящик B</JDS_Wooden_Crate_B.label>
+  <JDS_Wooden_Crate_B.description>Открытый ящик из деревянных реек для хранения и перевозки грузов.</JDS_Wooden_Crate_B.description>
+  <JDS_Wooden_Crate_C.label>деревянный ящик C</JDS_Wooden_Crate_C.label>
+  <JDS_Wooden_Crate_C.description>Открытый ящик из деревянных реек для хранения и перевозки грузов.</JDS_Wooden_Crate_C.description>
+  <JDS_Wooden_Crate_Large.label>большой деревянный ящик</JDS_Wooden_Crate_Large.label>
+  <JDS_Wooden_Crate_Large.description>Вместительный деревянный ящик для хранения вещей.</JDS_Wooden_Crate_Large.description>
+  <JDS_Wooden_Barrel_Pile.label>группа бочек</JDS_Wooden_Barrel_Pile.label>
+  <JDS_Wooden_Barrel_Pile.description>Несколько бочек для хранения разных вещей.</JDS_Wooden_Barrel_Pile.description>
+  <JDS_Metal_Crate.label>металлический ящик</JDS_Metal_Crate.label>
+  <JDS_Metal_Crate.description>Вместительный металлический ящик защищает содержимое от износа даже под открытым небом.</JDS_Metal_Crate.description>
+  <JDS_Metal_Crate_Pile.label>группа металлических ящиков</JDS_Metal_Crate_Pile.label>
+  <JDS_Metal_Crate_Pile.description>Прочные металлические ящики защищают содержимое от износа даже под открытым небом.</JDS_Metal_Crate_Pile.description>
+  <JDS_Metal_Crate_Small_Pile.label>малая группа металлических ящиков</JDS_Metal_Crate_Small_Pile.label>
+  <JDS_Metal_Crate_Small_Pile.description>Прочные металлические ящики защищают содержимое от износа даже под открытым небом.</JDS_Metal_Crate_Small_Pile.description>
+  <JDS_Metal_Crate_Large_Pile.label>большая группа металлических ящиков</JDS_Metal_Crate_Large_Pile.label>
+  <JDS_Metal_Crate_Large_Pile.description>Прочные металлические ящики защищают содержимое от износа даже под открытым небом.</JDS_Metal_Crate_Large_Pile.description>
+  <JDS_Metal_Crate_Bigger_Pile.label>очень большая группа металлических ящиков</JDS_Metal_Crate_Bigger_Pile.label>
+  <JDS_Metal_Crate_Bigger_Pile.description>Прочные металлические ящики защищают содержимое от износа даже под открытым небом.</JDS_Metal_Crate_Bigger_Pile.description>
+  <JDSMilitaryGradeCrateSmall.label>малый военный ящик</JDSMilitaryGradeCrateSmall.label>
+  <JDSMilitaryGradeCrateSmall.description>Прочное хранилище военного образца для оружия и боеприпасов.</JDSMilitaryGradeCrateSmall.description>
+  <JDSMilitary_Grade_Crate_Small_Pile.label>группа военных ящиков</JDSMilitary_Grade_Crate_Small_Pile.label>
+  <JDSMilitary_Grade_Crate_Small_Pile.description>Прочное хранилище военного образца для оружия и боеприпасов.</JDSMilitary_Grade_Crate_Small_Pile.description>
+  <JDSMilitary_Grade_Crate_Long.label>длинный военный ящик</JDSMilitary_Grade_Crate_Long.label>
+  <JDSMilitary_Grade_Crate_Long.description>Прочное хранилище военного образца для оружия и боеприпасов.</JDSMilitary_Grade_Crate_Long.description>
+  <JDSMilitary_Grade_crate_Large.label>большой военный ящик</JDSMilitary_Grade_crate_Large.label>
+  <JDSMilitary_Grade_crate_Large.description>Прочное хранилище военного образца для оружия и боеприпасов.</JDSMilitary_Grade_crate_Large.description>
+  <JDSShippingContainerRed.label>красный грузовой контейнер</JDSShippingContainerRed.label>
+  <JDSShippingContainerRed.description>Прочный контейнер для хранения, перевозки и перегрузки товаров.</JDSShippingContainerRed.description>
+  <JDSShippingContainerBlue.label>синий грузовой контейнер</JDSShippingContainerBlue.label>
+  <JDSShippingContainerBlue.description>Прочный контейнер для хранения, перевозки и перегрузки товаров.</JDSShippingContainerBlue.description>
+  <JDSShippingContainerGreen.label>зелёный грузовой контейнер</JDSShippingContainerGreen.label>
+  <JDSShippingContainerGreen.description>Прочный контейнер для хранения, перевозки и перегрузки товаров.</JDSShippingContainerGreen.description>
+  <JDSTool_Box.label>инструментальный шкаф</JDSTool_Box.label>
+  <JDSTool_Box.description>Вместительное хранилище для инструментов, оружия и одежды.</JDSTool_Box.description>
+  <JDSPallet_Box.label>поддон с коробками</JDSPallet_Box.label>
+  <JDSPallet_Box.description>Картонные коробки на стальном поддоне.</JDSPallet_Box.description>
+  <JDSPallet_Container.label>стальной поддон с химикатами</JDSPallet_Container.label>
+  <JDSPallet_Container.description>Металлические канистры с химикатами на стальном поддоне.</JDSPallet_Container.description>
+  <JDSIndustrial_shelf.label>промышленный стеллаж</JDSIndustrial_shelf.label>
+  <JDSIndustrial_shelf.description>Массивный стеллаж для хранения самых разных вещей.</JDSIndustrial_shelf.description>
+  <JDSBank_Vault.label>банковское хранилище</JDSBank_Vault.label>
+  <JDSBank_Vault.description>Массивное защищённое хранилище для ценностей.</JDSBank_Vault.description>
+  <JDSAmmo_BoxA.label>коробка для боеприпасов</JDSAmmo_BoxA.label>
+  <JDSAmmo_BoxA.description>Коробка для хранения боеприпасов.</JDSAmmo_BoxA.description>
+  <JDSAmmo_BoxB.label>малая группа коробок для боеприпасов</JDSAmmo_BoxB.label>
+  <JDSAmmo_BoxB.description>Несколько коробок для хранения боеприпасов.</JDSAmmo_BoxB.description>
+  <JDSAmmo_BoxC.label>большая группа коробок для боеприпасов</JDSAmmo_BoxC.label>
+  <JDSAmmo_BoxC.description>Несколько коробок для хранения боеприпасов.</JDSAmmo_BoxC.description>
+  <JDSAmmo_Crate.label>ящик для боеприпасов</JDSAmmo_Crate.label>
+  <JDSAmmo_Crate.description>Вместительный ящик для боеприпасов.</JDSAmmo_Crate.description>
+  <JDSAmmo_Crate_Piles.label>группа ящиков для боеприпасов</JDSAmmo_Crate_Piles.label>
+  <JDSAmmo_Crate_Piles.description>Несколько ящиков для хранения боеприпасов.</JDSAmmo_Crate_Piles.description>
+  <JDS_Basket.label>группа корзин</JDS_Basket.label>
+  <JDS_Basket.description>Несколько корзин для хранения вещей.</JDS_Basket.description>
+  <JDS_Bulk_Water.label>ёмкость для жидкостей</JDS_Bulk_Water.label>
+  <JDS_Bulk_Water.description>Большая пластиковая ёмкость для хранения жидкостей.</JDS_Bulk_Water.description>
+  <JDSBeer_Crate.label>ящик для пива</JDSBeer_Crate.label>
+  <JDSBeer_Crate.description>Ящик для пива и других напитков.</JDSBeer_Crate.description>
+  <JDSRefrigerator.label>холодильник</JDSRefrigerator.label>
+  <JDSRefrigerator.description>Холодильник для хранения продуктов.</JDSRefrigerator.description>
+  <JDSMegaFridge.label>мегахолодильник</JDSMegaFridge.label>
+  <JDSMegaFridge.description>Промышленный холодильник для хранения большого количества продуктов.</JDSMegaFridge.description>
+  <JDS_Bundles_Wrap.label>свёртки</JDS_Bundles_Wrap.label>
+  <JDS_Bundles_Wrap.description>Свёртки с разными вещами.</JDS_Bundles_Wrap.description>
+  <JDS_Bundles_Wrap_Big.label>большие свёртки</JDS_Bundles_Wrap_Big.label>
+  <JDS_Bundles_Wrap_Big.description>Свёртки с разными вещами.</JDS_Bundles_Wrap_Big.description>
+  <JDS_Bundles_Wrap_Pile.label>груда свёртков</JDS_Bundles_Wrap_Pile.label>
+  <JDS_Bundles_Wrap_Pile.description>Свёртки с разными вещами.</JDS_Bundles_Wrap_Pile.description>
+  <JDS_ChemfuelPump.label>малая ёмкость для химикатов</JDS_ChemfuelPump.label>
+  <JDS_ChemfuelPump.description>Небольшое хранилище для химикатов.</JDS_ChemfuelPump.description>
+  <JDS_Large_Chemfuel_Storage.label>большая ёмкость для химикатов</JDS_Large_Chemfuel_Storage.label>
+  <JDS_Large_Chemfuel_Storage.description>Большой резервуар для хранения химикатов.</JDS_Large_Chemfuel_Storage.description>
+  <JDS_File_Shelf.label>офисный стеллаж</JDS_File_Shelf.label>
+  <JDS_File_Shelf.description>Лабораторный стеллаж для артефактов и техночертежей.</JDS_File_Shelf.description>
+  <JDS_Large_Pallet.label>большой поддон</JDS_Large_Pallet.label>
+  <JDS_Large_Pallet.description>Плоский поддон для размещения грузов.</JDS_Large_Pallet.description>
+  <JDS_Large_Can_Pallet.label>большой поддон с химикатами</JDS_Large_Can_Pallet.label>
+  <JDS_Large_Can_Pallet.description>Металлические канистры с химикатами на поддоне.</JDS_Large_Can_Pallet.description>
+  <JDS_Large_A_Pallet.label>большой поддон A</JDS_Large_A_Pallet.label>
+  <JDS_Large_A_Pallet.description>Коробки, сложенные на поддоне.</JDS_Large_A_Pallet.description>
+  <JDS_Large_B_Pallet.label>большой поддон B</JDS_Large_B_Pallet.label>
+  <JDS_Large_B_Pallet.description>Коробки, сложенные на поддоне.</JDS_Large_B_Pallet.description>
+  <JDS_Large_C_Pallet.label>большой поддон C</JDS_Large_C_Pallet.label>
+  <JDS_Large_C_Pallet.description>Коробки, сложенные на поддоне.</JDS_Large_C_Pallet.description>
+  <JDS_Large_D_Pallet.label>большой поддон D</JDS_Large_D_Pallet.label>
+  <JDS_Large_D_Pallet.description>Коробки, сложенные на поддоне.</JDS_Large_D_Pallet.description>
+  <JDS_Large_E_Pallet.label>большой поддон E</JDS_Large_E_Pallet.label>
+  <JDS_Large_E_Pallet.description>Поддоны, сложенные на поддоне. Для тех, кто очень любит поддоны.</JDS_Large_E_Pallet.description>
+  <JDS_Large_Post_Box.label>почтовый ящик</JDS_Large_Post_Box.label>
+  <JDS_Large_Post_Box.description>Почти как настоящий почтовый ящик. Или всё-таки настоящий?</JDS_Large_Post_Box.description>
+  <JDSMetal_Shelf_A_Full.label>стеллаж A</JDSMetal_Shelf_A_Full.label>
+  <JDSMetal_Shelf_A_Full.description>Стеллаж для товаров в вашей лавке на окраине мира.</JDSMetal_Shelf_A_Full.description>
+  <JDSMetal_Shelf_B_Full.label>стеллаж B</JDSMetal_Shelf_B_Full.label>
+  <JDSMetal_Shelf_B_Full.description>Стеллаж для товаров в вашей лавке на окраине мира.</JDSMetal_Shelf_B_Full.description>
+  <JDSShelf_A_Full.label>стеллаж C</JDSShelf_A_Full.label>
+  <JDSShelf_A_Full.description>Стеллаж для товаров в вашей лавке на окраине мира.</JDSShelf_A_Full.description>
+  <JDSShelf_A_Empty.label>стеллаж D</JDSShelf_A_Empty.label>
+  <JDSShelf_A_Empty.description>Стеллаж для товаров в вашей лавке. Этот выглядит пустым.</JDSShelf_A_Empty.description>
+  <JDSPallet.label>малый поддон</JDSPallet.label>
+  <JDSPallet.description>Небольшой поддон для грузов.</JDSPallet.description>
+  <JDSPallet_Can.label>деревянный поддон с химикатами</JDSPallet_Can.label>
+  <JDSPallet_Can.description>Металлические канистры с химикатами на деревянном поддоне.</JDSPallet_Can.description>
+  <JDSPallet_Crate.label>ящик на поддоне</JDSPallet_Crate.label>
+  <JDSPallet_Crate.description>Деревянный ящик на поддоне.</JDSPallet_Crate.description>
+  <JDSSafe.label>сейф</JDSSafe.label>
+  <JDSSafe.description>Защищённое хранилище для ценностей.</JDSSafe.description>
+  <JDSSilo.label>силос для химикатов</JDSSilo.label>
+  <JDSSilo.description>Огромный силос для хранения химикатов.</JDSSilo.description>
+  <JDSmaller_locker.label>малый шкафчик</JDSmaller_locker.label>
+  <JDSmaller_locker.description>Небольшой шкаф для одежды.</JDSmaller_locker.description>
+  <JDSLarge_locker.label>большой шкафчик</JDSLarge_locker.label>
+  <JDSLarge_locker.description>Вместительный шкаф для одежды.</JDSLarge_locker.description>
+  <JDS_Med_Storage.label>медицинский холодильник</JDS_Med_Storage.label>
+  <JDS_Med_Storage.description>Охлаждаемый шкаф для лекарств и медицинского сырья. Защищает содержимое от порчи.</JDS_Med_Storage.description>
+  <JDSVending_Machine.label>торговый автомат A</JDSVending_Machine.label>
+  <JDSVending_Machine.description>Торговый автомат охлаждает напитки, препараты и сладости.</JDSVending_Machine.description>
+  <JDSVending_Machine_two.label>торговый автомат B</JDSVending_Machine_two.label>
+  <JDSVending_Machine_two.description>Торговый автомат охлаждает напитки, препараты и сладости.</JDSVending_Machine_two.description>
+  <JDSwheelbarrow.label>тачка</JDSwheelbarrow.label>
+  <JDSwheelbarrow.description>Тачка для сыпучих материалов, обломков и отходов.</JDSwheelbarrow.description>
+  <JDS_1ResourcesCrate.label>ящик для древесины</JDS_1ResourcesCrate.label>
+  <JDS_1ResourcesCrate.description>Вмещает до 10 стаков древесины.</JDS_1ResourcesCrate.description>
+  <JDS_3ResourcesCrate.label>ящик для ткани</JDS_3ResourcesCrate.label>
+  <JDS_3ResourcesCrate.description>Вмещает до 10 стаков ткани.</JDS_3ResourcesCrate.description>
+  <JDS_4ResourcesCrate.label>ящик для кожи</JDS_4ResourcesCrate.label>
+  <JDS_4ResourcesCrate.description>Вмещает до 10 стаков кожи.</JDS_4ResourcesCrate.description>
+  <JDS_5ResourcesCrate.label>ящик для деталей</JDS_5ResourcesCrate.label>
+  <JDS_5ResourcesCrate.description>Вмещает до 10 стаков компонентов, деталей и проводов.</JDS_5ResourcesCrate.description>
+  <JDS_6ResourcesCrate.label>ящик для деталей</JDS_6ResourcesCrate.label>
+  <JDS_6ResourcesCrate.description>Вмещает до 10 стаков компонентов, деталей и проводов.</JDS_6ResourcesCrate.description>
+  <JDS_7ResourcesCrate.label>ящик для каменных блоков</JDS_7ResourcesCrate.label>
+  <JDS_7ResourcesCrate.description>Вмещает до 10 стаков каменных блоков.</JDS_7ResourcesCrate.description>
+  <JDS_2ResourcesCrate.label>ящик для руды</JDS_2ResourcesCrate.label>
+  <JDS_2ResourcesCrate.description>Вмещает до 10 стаков руды.</JDS_2ResourcesCrate.description>
+  <JDS_8ResourcesCrate.label>ящик для золота</JDS_8ResourcesCrate.label>
+  <JDS_8ResourcesCrate.description>Вмещает до 10 стаков золота.</JDS_8ResourcesCrate.description>
+  <JDS_9ResourcesCrate.label>ящик для руды</JDS_9ResourcesCrate.label>
+  <JDS_9ResourcesCrate.description>Вмещает до 10 стаков руды.</JDS_9ResourcesCrate.description>
+  <JDS_10ResourcesCrate.label>ящик для сплавов</JDS_10ResourcesCrate.label>
+  <JDS_10ResourcesCrate.description>Вмещает до 10 стаков металлических сплавов.</JDS_10ResourcesCrate.description>
+  <JDS_Industrial_Dumpster_Chunk.label>промышленный контейнер для камня</JDS_Industrial_Dumpster_Chunk.label>
+  <JDS_Industrial_Dumpster_Chunk.description>Вмещает большое количество каменных обломков и блоков.</JDS_Industrial_Dumpster_Chunk.description>
+  <JDS_Industrial_Dumpster_Slag.label>промышленный контейнер для шлака</JDS_Industrial_Dumpster_Slag.label>
+  <JDS_Industrial_Dumpster_Slag.description>Вмещает большое количество шлака.</JDS_Industrial_Dumpster_Slag.description>
+  <JDS_11ResourcesCrate.label>ящик для каменных обломков</JDS_11ResourcesCrate.label>
+  <JDS_11ResourcesCrate.description>Вмещает до 20 стаков каменных обломков.</JDS_11ResourcesCrate.description>
+  <JDS_12ResourcesCrate.label>ящик для каменных обломков</JDS_12ResourcesCrate.label>
+  <JDS_12ResourcesCrate.description>Вмещает до 20 стаков каменных обломков.</JDS_12ResourcesCrate.description>
+  <JDS_13ResourcesCrate.label>ящик для каменных обломков</JDS_13ResourcesCrate.label>
+  <JDS_13ResourcesCrate.description>Вмещает до 20 стаков каменных обломков.</JDS_13ResourcesCrate.description>
+  <JDS_14ResourcesCrate.label>ящик для каменных обломков</JDS_14ResourcesCrate.label>
+  <JDS_14ResourcesCrate.description>Вмещает до 20 стаков каменных обломков.</JDS_14ResourcesCrate.description>
+  <JDS_15ResourcesCrate.label>ящик для каменных обломков</JDS_15ResourcesCrate.label>
+  <JDS_15ResourcesCrate.description>Вмещает до 20 стаков каменных обломков.</JDS_15ResourcesCrate.description>
+</LanguageData>

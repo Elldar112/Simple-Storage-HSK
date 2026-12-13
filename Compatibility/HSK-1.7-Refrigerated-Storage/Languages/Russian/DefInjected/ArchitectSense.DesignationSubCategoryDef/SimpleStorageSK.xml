@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SubCategory_Supply.label>Ящики для материалов</SubCategory_Supply.label>
+  <SubCategory_Supply.description>Ящики для небольших запасов материалов, нужных ремесленникам.</SubCategory_Supply.description>
+  <SubCategory_CrateW.label>Деревянные ящики</SubCategory_CrateW.label>
+  <SubCategory_CrateW.description>Деревянные ящики для хранения вещей.</SubCategory_CrateW.description>
+  <SubCategory_CrateM.label>Металлические ящики</SubCategory_CrateM.label>
+  <SubCategory_CrateM.description>Крепкие металлические ящики. Они прочнее и вместительнее деревянных.</SubCategory_CrateM.description>
+  <SubCategory_Pallet.label>Поддоны</SubCategory_Pallet.label>
+  <SubCategory_Pallet.description>Поддоны для размещения грузов.</SubCategory_Pallet.description>
+  <SubCategory_Bundle.label>Свёртки</SubCategory_Bundle.label>
+  <SubCategory_Bundle.description>Недорогой способ хранить вещи в упаковке.</SubCategory_Bundle.description>
+  <SubCategory_Barrel.label>Бочки</SubCategory_Barrel.label>
+  <SubCategory_Barrel.description>Бочки для хранения вещей.</SubCategory_Barrel.description>
+  <SubCategory_StorageShelfs.label>Стеллажи</SubCategory_StorageShelfs.label>
+  <SubCategory_StorageShelfs.description>Стеллажи для товаров в вашей лавке.</SubCategory_StorageShelfs.description>
+  <SubCategory_Refrigerators.label>Холодильники</SubCategory_Refrigerators.label>
+  <SubCategory_Refrigerators.description>Холодильники сохраняют продукты свежими.</SubCategory_Refrigerators.description>
+  <SubCategory_Chemical.label>Хранение химикатов</SubCategory_Chemical.label>
+  <SubCategory_Chemical.description>Разные ёмкости для хранения химикатов.</SubCategory_Chemical.description>
+  <SubCategory_Military.label>Военные хранилища</SubCategory_Military.label>
+  <SubCategory_Military.description>Хранилища военного образца для оружия и боеприпасов.</SubCategory_Military.description>
+  <SubCategory_Dumpster.label>Промышленные контейнеры</SubCategory_Dumpster.label>
+  <SubCategory_Dumpster.description>Большие контейнеры для каменных обломков, блоков и шлака.</SubCategory_Dumpster.description>
+  <SubCategory_Lockers.label>Шкафчики</SubCategory_Lockers.label>
+  <SubCategory_Lockers.description>Шкафы для хранения одежды.</SubCategory_Lockers.description>
+  <SubCategory_Vault.label>Хранилища ценностей</SubCategory_Vault.label>
+  <SubCategory_Vault.description>Защищённые хранилища для ценностей.</SubCategory_Vault.description>
+  <SubCategory_Industrial_Storage.label>Промышленные хранилища</SubCategory_Industrial_Storage.label>
+  <SubCategory_Industrial_Storage.description>Вместительные хранилища промышленного масштаба.</SubCategory_Industrial_Storage.description>
+  <SubCategory_StorageMisc.label>Прочее</SubCategory_StorageMisc.label>
+  <SubCategory_StorageMisc.description>Разные приспособления для хранения.</SubCategory_StorageMisc.description>
+</LanguageData>
