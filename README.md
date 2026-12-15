@@ -1,6 +1,5 @@
 **Simple Storage HSK**
 
-
 ![Preview](https://user-images.githubusercontent.com/64644323/151061009-a288b03d-4d86-49d4-b06a-7e7293ca971b.png)
 
 Adds over 70 of new storage options, all converted for HSK materials and research and neatly compacted into subcategories. Fully customizable stack size and storage filters via LWM's Deep Storage mod options if You feel like something is too strong/weak.
@@ -9,7 +8,7 @@ Original Mod: https://steamcommunity.com/sharedfiles/filedetails/?id=1961098970
 
 **Important: Due to Deep Storage and Architect Sense conflict, You have to disable "Put all storage units here" in LWM's Deep Storage mod options and restart the game, opening Deep Storage options will break it again putting things inside and outside subcategories until next restart.**
 
-Safe to add mid-game, works for 1.2-1.5.
+Safe to add mid-game.
 
 ```
 - HSK Material and Research conversion
@@ -23,4 +22,3 @@ Safe to add mid-game, works for 1.2-1.5.
 - Removed Deep Storage dependency as it is integrated in Core SK
 - Renamed some storage to better suit their new purpose and don't be confusing
 ```
-
